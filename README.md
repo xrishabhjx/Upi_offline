@@ -5,9 +5,9 @@
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.5-brightgreen.svg)](https://spring.io/projects/spring-boot)
 [![Security](https://img.shields.io/badge/Security-RSA--2048%20%2B%20AES--256--GCM-blue.svg)]()
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED.svg)](https://www.docker.com/)
-[![Author](https://img.shields.io/badge/Author-Vaishnavi%20Singh-purple.svg)]()
+[![Author](https://img.shields.io/badge/Author-Rishabh%20Jain-purple.svg)]()
 
-> **Author**: Vaishnavi Singh  
+> **Author**: Rishabh Jain  
 > **Project**: BharatMesh Pay (Offline-First UPI Mesh Network Engine)  
 > **Live Demo**: [https://bharatmeshpay.onrender.com](https://bharatmeshpay.onrender.com)  
 > **Status**: Production-Ready Prototype & Interactive Simulator  
@@ -184,9 +184,9 @@ java -jar target/upi-offline-mesh-0.0.1-SNAPSHOT.jar
 
 ## 👩‍💻 Author & Attribution
 
-**Vaishnavi Singh**  
+**Rishabh Jain**  
 *Project Lead & Systems Architect*  
-GitHub: [@vaishnavisng](https://github.com/vaishnavisng)  
+GitHub: [@xrishabhjx](https://github.com/xrishabhjx)  
 
 ---
 
